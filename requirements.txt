@@ -1,0 +1,12 @@
+pyside6
+sqlmodel
+sqlalchemy
+alembic
+pydantic
+pandas
+scikit-learn
+joblib
+python-dotenv
+matplotlib
+pytest
+ruff
